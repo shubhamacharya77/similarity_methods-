@@ -1,0 +1,13 @@
+langchain
+langchain-core 
+langchain-community
+dotenv
+langchain-groq
+fastapi
+uvicorn
+langchain-huggingface
+sentence-transformers
+python-multipart
+pymupdf
+chromadb
+fastmcp
